@@ -690,6 +690,10 @@
             background: linear-gradient(135deg, #052e16 0%, #166534 50%, #facc15 100%);
         }
 
+        .theme-vif .insove {
+            background: linear-gradient(135deg, #D4A5A5, #8EA7E9);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
