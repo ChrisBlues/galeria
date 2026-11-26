@@ -698,6 +698,10 @@
             background: linear-gradient(135deg, #FF7B3D 0%, #4F46E5 100%);
         }
 
+        .theme-vif .primpick {
+            background: linear-gradient(90deg, #352550 0%, #d5b3f7 100%);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
