@@ -702,6 +702,10 @@
             background: linear-gradient(90deg, #352550 0%, #d5b3f7 100%);
         }
 
+        .theme-vif .restaurant {
+            background: linear-gradient(135deg, #6f4e37, #c68642, #f3d19c);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
