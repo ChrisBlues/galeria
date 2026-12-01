@@ -706,6 +706,10 @@
             background: linear-gradient(135deg, #6f4e37, #c68642, #f3d19c);
         }
 
+        .theme-vif .sceo {
+            background: linear-gradient(135deg, #2563EB, #0EA5E9);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
