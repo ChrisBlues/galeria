@@ -710,6 +710,10 @@
             background: linear-gradient(135deg, #2563EB, #0EA5E9);
         }
 
+        .theme-vif .lalesvpn {
+            background: linear-gradient(135deg, #4c1d95, #7c3aed, #c084fc);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
