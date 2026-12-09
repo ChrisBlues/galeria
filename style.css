@@ -718,6 +718,10 @@
             background: linear-gradient(135deg, #2F1B4E 0%, #4D2A7A 60%, #FF7A21 100%);
         }
 
+        .theme-vif .juniperash {
+            background: linear-gradient(135deg, #0d2419 0%, #1c3b2c 50%, #d79a68 100%);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
