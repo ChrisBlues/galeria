@@ -722,6 +722,13 @@
             background: linear-gradient(135deg, #0d2419 0%, #1c3b2c 50%, #d79a68 100%);
         }
 
+        .theme-vif .micro {
+            background: linear-gradient(135deg,
+#ff6b6b 0%,
+#ff8e53 50%,
+#ffb347 100%)
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
