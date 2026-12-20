@@ -723,10 +723,11 @@
         }
 
         .theme-vif .micro {
-            background: linear-gradient(135deg,
-#ff6b6b 0%,
-#ff8e53 50%,
-#ffb347 100%)
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 50%, #ffb347 100%);
+        }
+
+        .theme-vif .girly {
+            background: linear-gradient(135deg, #cf3477, #FFB6D5, hsl(336, 84%, 70%));
         }
 
         .theme-vif .card a {
