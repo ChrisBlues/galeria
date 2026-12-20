@@ -730,6 +730,10 @@
             background: linear-gradient(135deg, #cf3477, #FFB6D5, hsl(336, 84%, 70%));
         }
 
+        .theme-vif .interior {
+            background: linear-gradient(135deg, #111827, #374151, #d6b98c);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
