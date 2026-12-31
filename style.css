@@ -738,6 +738,10 @@
             background: linear-gradient(135deg, #321D36, #75465D, #C58D91);
         }
 
+        .theme-vif .makeup {
+            background: linear-gradient(135deg, #52193b, #E65ACB);
+        }
+
         .theme-vif .card a {
             color: #fff;
         }
